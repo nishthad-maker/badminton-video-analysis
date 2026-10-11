@@ -19,6 +19,7 @@ SUITES = [
     ("test_crossings.py", "a shuttle that never crosses the net is not play"),
     ("test_prepare.py", "length cap, frame-rate cap, TrackNet copy, threshold scaling"),
     ("test_corners.py", "serve corner not counted; batched frame reader"),
+    ("test_batch.py", "TrackNet batch/worker count adapts to the runtime"),
 ]
 
 failed = []
